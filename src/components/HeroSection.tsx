@@ -17,11 +17,23 @@ export const HeroSection = () => {
           </span>
         </div>
 
-        {/* Hero Card Container with soft creme-green glass backdrop */}
-        <div className="bg-[#fbfcf9]/85 backdrop-blur-[14px] px-6 sm:px-12 py-8 sm:py-12 rounded-[36px] sm:rounded-[48px] border border-emerald-100 shadow-xl mb-6 max-w-5xl w-full">
+        {/* Hero Card Container with soft creme-green glass backdrop & ambient fade packet image */}
+        <div className="relative overflow-hidden bg-[#fbfcf9]/88 backdrop-blur-[16px] px-6 sm:px-12 py-8 sm:py-12 rounded-[36px] sm:rounded-[48px] border border-emerald-100/90 shadow-xl mb-6 max-w-5xl w-full group">
           
+          {/* Subtle Ambient Smooth Fade Background Packet Visual */}
+          <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden flex items-center justify-center">
+            {/* Soft scale animation on hover */}
+            <img
+              src="/products/hero-packet-hands.jpg"
+              alt="FineFeel Anion Napkin in hands ambient background"
+              className="w-full h-full object-cover object-center opacity-[0.09] sm:opacity-[0.11] filter blur-[0.5px] scale-100 group-hover:scale-105 transition-all duration-1000 ease-out"
+            />
+            {/* Smooth Radial Vignette Gradient so text remains 100% crisp and readable */}
+            <div className="absolute inset-0 bg-radial from-transparent via-[#fbfcf9]/75 to-[#fbfcf9]" />
+          </div>
+
           {/* Company Name with RevealText interactive animation */}
-          <div className="py-2 sm:py-3 mb-2 flex flex-col items-center justify-center">
+          <div className="relative z-10 py-2 sm:py-3 mb-2 flex flex-col items-center justify-center">
             <RevealText
               text="FINEFEEL"
               textColor="text-[#162a22]"
@@ -37,25 +49,25 @@ export const HeroSection = () => {
             </div>
           </div>
 
-          <h2 className="font-heading font-extrabold text-[clamp(1.75rem,4vw,3.2rem)] leading-[1.05] tracking-[-0.03em] text-[#162a22] uppercase">
+          <h2 className="relative z-10 font-heading font-extrabold text-[clamp(1.75rem,4vw,3.2rem)] leading-[1.05] tracking-[-0.03em] text-[#162a22] uppercase">
             Engineered <span className="text-emerald-700">Absolute</span> Protection.
           </h2>
 
           {/* Body text in Inter */}
-          <p className="font-body text-sm sm:text-base lg:text-lg text-[#40564d] leading-[1.65] max-w-2xl mx-auto mt-4 sm:mt-5">
+          <p className="relative z-10 font-body text-sm sm:text-base lg:text-lg text-[#3d5249] leading-[1.65] max-w-2xl mx-auto mt-4 sm:mt-5">
             FineFeel Secure Pvt. Ltd. deploys continuous high-speed automation and Japanese SAP cores 
             to produce next-generation feminine hygiene and infant-care essentials at scale.
           </p>
 
           {/* Action Buttons */}
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 mt-6 sm:mt-8 w-full sm:w-auto">
+          <div className="relative z-10 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 mt-6 sm:mt-8 w-full sm:w-auto">
             {/* Primary CTA: Orange pill with arrow icon */}
             <Link
               href="#products"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 sm:px-8 sm:py-4 rounded-full bg-[#f16221] text-white text-[14px] sm:text-[15px] font-bold uppercase tracking-wider hover:scale-[1.02] active:scale-100 transition-transform duration-200 shadow-md group"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 sm:px-8 sm:py-4 rounded-full bg-[#f16221] text-white text-[14px] sm:text-[15px] font-bold uppercase tracking-wider hover:scale-[1.02] active:scale-100 transition-transform duration-200 shadow-md group/btn"
             >
               <span>Explore Product Portfolio</span>
-              <ArrowUpRight className="w-4 h-4 sm:w-5 sm:h-5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-200" />
+              <ArrowUpRight className="w-4 h-4 sm:w-5 sm:h-5 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform duration-200" />
             </Link>
 
             {/* Secondary CTA: Ghost button with creme-green border */}
