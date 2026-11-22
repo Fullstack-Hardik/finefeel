@@ -24,14 +24,14 @@ export const ProductArchitectureSection = () => {
           </p>
         </div>
 
-        {/* 3 Notched Project Cards with the actual product pack imagery and matching specs */}
+        {/* 3 Notched Project Cards with professional studio photos from the carousel */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {/* Card 1: FineFeel Blue Pack (7 Pads Wings - Extra Absorbent Sap Gel) */}
+          {/* Card 1: FineFeel Anion Sanitary Napkins in hands (High aesthetic professional shot) */}
           <NotchedProjectCard
             href="#contact"
             title="FineFeel Anion Sanitary Napkins"
             description="7 Pads Wings XL (280mm). Extra absorbent SAP gel technology, anti-bacterial green chip, and cottony soft hygienic comfort."
-            image="/products/finefeel-blue-pack.jpg"
+            image="/products/finefeel-blue-hands.jpg"
             badge="7 Pads Wings XL (280mm)"
             tags={["SAP Gel", "Anion Strip", "Over Night Care"]}
             surface="#fbfcf9"
@@ -39,12 +39,12 @@ export const ProductArchitectureSection = () => {
             monochrome={false}
           />
 
-          {/* Card 2: FineFeel Pink Pack (6 Pads Wings Extra Large 280mm) */}
+          {/* Card 2: FineFeel Pink Pack on pure cotton & feathers (High aesthetic studio shot) */}
           <NotchedProjectCard
             href="#contact"
             title="FineFeel Cottony Soft Napkins"
             description="6 Pads Extra Large (280mm) with magic gel core, fresh floral scent, soft wings, and up to 12 hours sustained leak lock."
-            image="/products/finefeel-pink-pack.jpg"
+            image="/products/finefeel-pink-cotton.jpg"
             badge="6 Pads Extra Large (280mm)"
             tags={["Magic Gel Core", "Cottony Soft", "Up to 12HR"]}
             surface="#fbfcf9"
@@ -52,12 +52,12 @@ export const ProductArchitectureSection = () => {
             monochrome={false}
           />
 
-          {/* Card 3: FineFeel Baby & Adult Diapers Line */}
+          {/* Card 3: FineFeel Mall Activation / Brand Lineup */}
           <NotchedProjectCard
             href="#contact"
             title="Baby Diaper & Adult Diapers"
             description="360° bubble-soft elastic waist, dual leg leak guards, high-speed fluid distribution, and rash-free breathability."
-            image="/products/finefeel-poster.jpg"
+            image="/products/finefeel-mall-activation.jpg"
             badge="Baby & Adult Line"
             tags={["Bubble Waist", "Dual Leak Guards", "Wetness Sensor"]}
             surface="#fbfcf9"
@@ -71,12 +71,12 @@ export const ProductArchitectureSection = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-5 relative rounded-2xl overflow-hidden border border-emerald-100 shadow-md h-64 sm:h-72">
               <img
-                src="/products/packshot-render.jpg"
+                src="/products/finefeel-pink-studio.jpg"
                 alt="FineFeel Packaging Studio Packshot"
                 className="w-full h-full object-cover object-center"
               />
               <div className="absolute top-3 left-3 bg-white/95 backdrop-blur-md px-3 py-1 rounded-full text-[11px] font-bold text-emerald-800 font-mono-kicker uppercase shadow-xs">
-                Packshot Studio View
+                Studio Packshot View
               </div>
             </div>
 
