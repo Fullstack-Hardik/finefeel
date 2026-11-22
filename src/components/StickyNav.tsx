@@ -11,7 +11,6 @@ import {
   Package,
   Images,
   HelpCircle,
-  BookOpen,
   Star,
   Mail,
 } from "lucide-react";
@@ -20,14 +19,13 @@ import { FineFeelLogo } from "@/components/ui/finefeel-logo";
 export const StickyNav = () => {
   const [mobileOpen, setMobileOpen] = useState(false);
 
-  // Exact requested links with corresponding modern lucide icons
+  // Clean navigation links (Blogs removed as requested)
   const links = [
     { label: "Home", href: "#hero", icon: Home },
     { label: "About", href: "#about", icon: Info },
     { label: "Products", href: "#products", icon: Package },
     { label: "Gallery", href: "#gallery", icon: Images },
     { label: "FAQs", href: "#faqs", icon: HelpCircle },
-    { label: "Blogs", href: "#blogs", icon: BookOpen },
     { label: "Reviews", href: "#reviews", icon: Star },
     { label: "Contact", href: "#contact", icon: Mail },
   ];
@@ -51,14 +49,14 @@ export const StickyNav = () => {
       </Link>
 
       {/* Center: Thin, crisp, balanced navigation links with subtle clean icons */}
-      <nav className="hidden lg:flex items-center gap-0.5 xl:gap-1.5">
+      <nav className="hidden lg:flex items-center gap-1 xl:gap-2">
         {links.map((link) => {
           const Icon = link.icon;
           return (
             <Link
               key={link.label}
               href={link.href}
-              className="inline-flex items-center gap-1.5 px-2.5 xl:px-3 py-1.5 rounded-full text-[13px] font-semibold text-[#162a22]/85 hover:text-[#f16221] hover:bg-emerald-50/70 transition-all duration-150 tracking-tight group"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-[13px] font-semibold text-[#162a22]/85 hover:text-[#f16221] hover:bg-emerald-50/70 transition-all duration-150 tracking-tight group"
             >
               <Icon className="w-3.5 h-3.5 text-emerald-700/80 group-hover:text-[#f16221] transition-colors" />
               <span>{link.label}</span>

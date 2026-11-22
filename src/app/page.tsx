@@ -6,7 +6,6 @@ import { Skiper47Carousel } from "@/components/Skiper47Carousel";
 import { ProductArchitectureSection } from "@/components/ProductArchitectureSection";
 import { ProofGrid } from "@/components/ProofGrid";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { BlogsSection } from "@/components/BlogsSection";
 import { SmoothFAQ } from "@/components/SmoothFAQ";
 import { CloudAtlas } from "@/components/CloudAtlas";
 import { DoodleCrewFooter } from "@/components/ui/doodle-crew-footer";
@@ -17,7 +16,7 @@ export default function Home() {
       {/* Cloud Atlas Fixed Sky Background covering the whole page */}
       <CloudAtlas speed={0.9} interactive={true} />
 
-      {/* Thin, sleek navigation bar with all requested links */}
+      {/* Thin, sleek navigation bar with all active links */}
       <StickyNav />
 
       <main id="main-content" className="flex-1 relative z-10 pt-14 sm:pt-16">
@@ -49,11 +48,6 @@ export default function Home() {
         {/* Reviews */}
         <div id="reviews">
           <ReviewsSection />
-        </div>
-
-        {/* Blogs / Research Journal */}
-        <div id="blogs">
-          <BlogsSection />
         </div>
 
         {/* FAQs */}
