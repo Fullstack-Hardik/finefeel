@@ -22,7 +22,7 @@ interface ModelCarouselProps {
   className?: string;
 }
 
-// Exactly the new real product showcase images provided by the user (old ones removed)
+// Exactly the authentic product showcase images
 const defaultImages = [
   {
     src: "/products/finefeel-blue-hands.jpg",
@@ -62,21 +62,21 @@ export const Skiper47Carousel: React.FC<ModelCarouselProps> = ({ className }) =>
   }, []);
 
   return (
-    <section className="py-24 sm:py-28 bg-[#fbfcf9]/85 backdrop-blur-[12px] border-y border-emerald-100/80 overflow-hidden">
-      <div className="max-w-[1248px] mx-auto px-4 sm:px-6 mb-12 text-center">
-        <span className="font-mono-kicker text-xs uppercase font-bold tracking-[0.14em] text-emerald-800 px-4 py-1.5 rounded-full bg-emerald-50 border border-emerald-200/80 inline-flex items-center gap-2 mb-3">
+    <section className="py-14 sm:py-18 bg-[#fbfcf9]/85 backdrop-blur-[12px] border-y border-emerald-100/80 overflow-hidden">
+      <div className="max-w-[1248px] mx-auto px-4 sm:px-6 mb-8 text-center">
+        <span className="font-mono-kicker text-[11px] sm:text-xs uppercase font-bold tracking-[0.14em] text-emerald-800 px-3.5 py-1 rounded-full bg-emerald-50 border border-emerald-200/80 inline-flex items-center gap-1.5 mb-2.5">
           <Sparkles className="w-3.5 h-3.5 text-emerald-600" />
           [ AUTHENTIC PRODUCT SHOWCASE • LIVE GALLERIES ]
         </span>
-        <h2 className="font-heading font-extrabold text-3xl sm:text-5xl tracking-[-0.04em] text-[#162a22] uppercase">
+        <h2 className="font-heading font-extrabold text-2xl sm:text-4xl tracking-[-0.04em] text-[#162a22] uppercase">
           FineFeel In Real Life
         </h2>
-        <p className="font-body text-sm sm:text-base text-[#40564d] mt-3 max-w-xl mx-auto">
+        <p className="font-body text-xs sm:text-sm text-[#40564d] mt-2 max-w-lg mx-auto">
           From pure organic cotton feather cushioning to live retail store activations, explore the real touch and reliability of FineFeel.
         </p>
       </div>
 
-      <div className="flex h-full w-full items-center justify-center overflow-hidden min-h-[460px]">
+      <div className="flex h-full w-full items-center justify-center overflow-hidden">
         {mounted && (
           <Carousel_001
             images={defaultImages}
@@ -99,7 +99,7 @@ const Carousel_001 = ({
   showNavigation = false,
   loop = true,
   autoplay = false,
-  spaceBetween = 32,
+  spaceBetween = 20,
 }: {
   images: { src: string; fallback: string; alt: string; title: string; category: string }[];
   className?: string;
@@ -111,7 +111,7 @@ const Carousel_001 = ({
 }) => {
   const css = `
   .Carousal_001 {
-    padding-bottom: 56px !important;
+    padding-bottom: 44px !important;
   }
   .Carousal_001 .swiper-pagination-bullet {
     background: #059669;
@@ -121,17 +121,17 @@ const Carousel_001 = ({
   .Carousal_001 .swiper-pagination-bullet-active {
     background: #F16221;
     opacity: 1;
-    width: 24px;
+    width: 20px;
     border-radius: 9999px;
   }
   `;
 
   return (
     <motion.div
-      initial={{ opacity: 0, translateY: 20 }}
+      initial={{ opacity: 0, translateY: 15 }}
       animate={{ opacity: 1, translateY: 0 }}
-      transition={{ duration: 0.4, delay: 0.2 }}
-      className={cn("w-full max-w-6xl relative px-4", className)}
+      transition={{ duration: 0.35, delay: 0.15 }}
+      className={cn("w-full max-w-4xl relative px-4 sm:px-8", className)}
     >
       <style>{css}</style>
 
@@ -154,8 +154,8 @@ const Carousel_001 = ({
           rotate: 0,
           slideShadows: false,
           stretch: 0,
-          depth: 120,
-          modifier: 2,
+          depth: 70,
+          modifier: 1.6,
         }}
         pagination={
           showPagination
@@ -178,14 +178,14 @@ const Carousel_001 = ({
         {images.map((img, index) => (
           <SwiperSlide
             key={index}
-            className="w-[280px] sm:w-[340px] md:w-[400px] aspect-[4/3] sm:aspect-[16/11] rounded-[28px] overflow-hidden bg-white shadow-xl border border-emerald-100 flex flex-col justify-end p-6 select-none relative group"
+            className="w-[230px] sm:w-[270px] md:w-[300px] aspect-[16/11] rounded-[22px] overflow-hidden bg-white shadow-md border border-emerald-100 flex flex-col justify-end p-4 select-none relative group"
           >
             {/* Background Image */}
             <div className="absolute inset-0 z-0 bg-neutral-100">
               <img
                 src={img.src}
                 alt={img.alt}
-                className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                 onError={(e) => {
                   const target = e.target as HTMLImageElement;
                   if (target.src !== img.fallback) {
@@ -194,15 +194,15 @@ const Carousel_001 = ({
                 }}
               />
               {/* Gradient Overlay for crisp text contrast */}
-              <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent" />
             </div>
 
             {/* Bottom Card Content */}
-            <div className="relative z-10 text-white space-y-1">
-              <span className="font-mono-kicker text-[10px] uppercase font-bold tracking-widest text-[#f16221] bg-black/50 backdrop-blur-md px-2.5 py-1 rounded-full border border-white/20 inline-block">
+            <div className="relative z-10 text-white space-y-0.5">
+              <span className="font-mono-kicker text-[9px] uppercase font-bold tracking-wider text-[#f16221] bg-black/50 backdrop-blur-md px-2 py-0.5 rounded-full border border-white/20 inline-block">
                 {img.category}
               </span>
-              <h3 className="font-heading font-extrabold text-base sm:text-lg md:text-xl text-white leading-tight">
+              <h3 className="font-heading font-extrabold text-xs sm:text-sm text-white leading-tight">
                 {img.title}
               </h3>
             </div>
@@ -210,20 +210,20 @@ const Carousel_001 = ({
         ))}
       </Swiper>
 
-      {/* Custom Navigation Buttons */}
+      {/* Custom Navigation Buttons (Compact & Sleek) */}
       {showNavigation && (
-        <div className="hidden sm:flex items-center justify-between absolute top-1/2 -translate-y-1/2 left-0 right-0 z-20 pointer-events-none px-2">
+        <div className="hidden sm:flex items-center justify-between absolute top-1/2 -translate-y-1/2 left-0 right-0 z-20 pointer-events-none px-1">
           <button
-            className="swiper-button-prev-custom pointer-events-auto w-12 h-12 rounded-full bg-white/90 backdrop-blur-md border border-emerald-200 text-[#162a22] shadow-lg flex items-center justify-center hover:bg-white hover:scale-105 active:scale-95 transition-all"
+            className="swiper-button-prev-custom pointer-events-auto w-9 h-9 rounded-full bg-white/90 backdrop-blur-md border border-emerald-200 text-[#162a22] shadow-md flex items-center justify-center hover:bg-white hover:scale-105 active:scale-95 transition-all"
             aria-label="Previous slide"
           >
-            <ChevronLeftIcon className="w-5 h-5" />
+            <ChevronLeftIcon className="w-4 h-4" />
           </button>
           <button
-            className="swiper-button-next-custom pointer-events-auto w-12 h-12 rounded-full bg-white/90 backdrop-blur-md border border-emerald-200 text-[#162a22] shadow-lg flex items-center justify-center hover:bg-white hover:scale-105 active:scale-95 transition-all"
+            className="swiper-button-next-custom pointer-events-auto w-9 h-9 rounded-full bg-white/90 backdrop-blur-md border border-emerald-200 text-[#162a22] shadow-md flex items-center justify-center hover:bg-white hover:scale-105 active:scale-95 transition-all"
             aria-label="Next slide"
           >
-            <ChevronRightIcon className="w-5 h-5" />
+            <ChevronRightIcon className="w-4 h-4" />
           </button>
         </div>
       )}
