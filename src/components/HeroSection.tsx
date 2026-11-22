@@ -18,18 +18,18 @@ export const HeroSection = () => {
         </div>
 
         {/* Hero Card Container with soft creme-green glass backdrop & ambient fade packet image */}
-        <div className="relative overflow-hidden bg-[#fbfcf9]/88 backdrop-blur-[16px] px-6 sm:px-12 py-8 sm:py-12 rounded-[36px] sm:rounded-[48px] border border-emerald-100/90 shadow-xl mb-6 max-w-5xl w-full group">
+        <div className="relative overflow-hidden bg-[#fbfcf9]/80 backdrop-blur-[14px] px-6 sm:px-12 py-8 sm:py-12 rounded-[36px] sm:rounded-[48px] border border-emerald-100 shadow-xl mb-6 max-w-5xl w-full group">
           
-          {/* Subtle Ambient Smooth Fade Background Packet Visual */}
+          {/* Clearly visible ambient packet visual with soft depth */}
           <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden flex items-center justify-center">
-            {/* Soft scale animation on hover */}
+            {/* Increased visibility: opacity 0.22 - 0.28 on hover */}
             <img
               src="/products/hero-packet-hands.jpg"
               alt="FineFeel Anion Napkin in hands ambient background"
-              className="w-full h-full object-cover object-center opacity-[0.09] sm:opacity-[0.11] filter blur-[0.5px] scale-100 group-hover:scale-105 transition-all duration-1000 ease-out"
+              className="w-full h-full object-cover object-center opacity-22 sm:opacity-26 group-hover:opacity-32 scale-100 group-hover:scale-105 transition-all duration-700 ease-out"
             />
-            {/* Smooth Radial Vignette Gradient so text remains 100% crisp and readable */}
-            <div className="absolute inset-0 bg-radial from-transparent via-[#fbfcf9]/75 to-[#fbfcf9]" />
+            {/* Gentle Radial Gradient to keep central text readable while leaving packet edges clearly visible */}
+            <div className="absolute inset-0 bg-radial from-[#fbfcf9]/50 via-[#fbfcf9]/80 to-[#fbfcf9]/95" />
           </div>
 
           {/* Company Name with RevealText interactive animation */}
@@ -54,7 +54,7 @@ export const HeroSection = () => {
           </h2>
 
           {/* Body text in Inter */}
-          <p className="relative z-10 font-body text-sm sm:text-base lg:text-lg text-[#3d5249] leading-[1.65] max-w-2xl mx-auto mt-4 sm:mt-5">
+          <p className="relative z-10 font-body text-sm sm:text-base lg:text-lg text-[#2a3f36] font-medium leading-[1.65] max-w-2xl mx-auto mt-4 sm:mt-5">
             FineFeel Secure Pvt. Ltd. deploys continuous high-speed automation and Japanese SAP cores 
             to produce next-generation feminine hygiene and infant-care essentials at scale.
           </p>
@@ -73,7 +73,7 @@ export const HeroSection = () => {
             {/* Secondary CTA: Ghost button with creme-green border */}
             <Link
               href="#about"
-              className="w-full sm:w-auto inline-flex items-center justify-center px-7 py-3.5 sm:px-8 sm:py-4 rounded-full bg-white/90 text-[#162a22] text-[14px] sm:text-[15px] font-bold border border-emerald-200 hover:bg-emerald-50 transition-all duration-200"
+              className="w-full sm:w-auto inline-flex items-center justify-center px-7 py-3.5 sm:px-8 sm:py-4 rounded-full bg-white/95 text-[#162a22] text-[14px] sm:text-[15px] font-bold border border-emerald-200 hover:bg-emerald-50 transition-all duration-200 shadow-xs"
             >
               Company Story
             </Link>
