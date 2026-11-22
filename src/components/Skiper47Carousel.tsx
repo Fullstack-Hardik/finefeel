@@ -22,48 +22,35 @@ interface ModelCarouselProps {
   className?: string;
 }
 
+// Exactly the new real product showcase images provided by the user (old ones removed)
 const defaultImages = [
   {
-    src: "/models/model-commercial-1.jpg",
-    fallback: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=900&q=80",
-    alt: "Confident active comfort with FineFeel Sanitary Napkins",
-    title: "All-Day Freedom & Confidence",
-    category: "FineFeel Sanitary Napkins",
-  },
-  {
-    src: "/products/finefeel-blue-pack.jpg",
-    fallback: "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=80",
-    alt: "FineFeel Anion Soft Cottony Napkins 7 Pads Wings XL",
+    src: "/products/finefeel-blue-hands.jpg",
+    fallback: "/products/finefeel-blue-pack.jpg",
+    alt: "FineFeel Anion Sanitary Napkins Ultra Thin 280mm XL in hands",
     title: "Anion SAP Gel Technology (280mm XL)",
-    category: "Product Packaging",
+    category: "Anion Sanitary Napkin",
   },
   {
-    src: "/models/model-commercial-2.jpg",
-    fallback: "https://images.unsplash.com/photo-1555252333-9f8e92e65df9?auto=format&fit=crop&w=900&q=80",
-    alt: "Joyful mother holding baby in FineFeel baby diapers",
-    title: "12-Hour Dryness & Gentle Care",
-    category: "Baby Diapers & Infant Pants",
+    src: "/products/finefeel-pink-cotton.jpg",
+    fallback: "/products/finefeel-pink-pack.jpg",
+    alt: "FineFeel 6 Pads Wings Extra Large 280mm cushioned on pure organic cotton and feathers",
+    title: "Feather & Pure Cotton Touch (280mm XL)",
+    category: "Cottony Soft Cover",
   },
   {
-    src: "/products/finefeel-pink-pack.jpg",
-    fallback: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=80",
-    alt: "FineFeel Cottony Soft 6 Pads Wings Extra Large 280mm",
-    title: "Magic Gel Core & Fresh Scent (280mm)",
-    category: "Overnight Protection",
+    src: "/products/finefeel-mall-activation.jpg",
+    fallback: "/products/finefeel-poster.jpg",
+    alt: "FineFeel Retail Mall Activation booth and brand promoter with consumers",
+    title: "Retail & Consumer Brand Presence",
+    category: "Nationwide Distribution",
   },
   {
-    src: "/products/packshot-render.jpg",
-    fallback: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=80",
-    alt: "Cleanroom sealed sterile foil pouch packaging",
-    title: "Touchless Sealed Pouch Packaging",
-    category: "Clean-Room Standard",
-  },
-  {
-    src: "/products/finefeel-poster.jpg",
-    fallback: "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=900&q=80",
-    alt: "FineFeel Full Lineup - Sanitary Napkins, Baby Diapers & Adult Diapers",
-    title: "Sanitary, Baby & Adult Diapers Line",
-    category: "FMCG Brand Portfolio",
+    src: "/products/finefeel-pink-studio.jpg",
+    fallback: "/products/finefeel-pink-pack.jpg",
+    alt: "FineFeel Extra Large 280mm XL Magic Gel with fresh flower scent studio packshot",
+    title: "12-Hour Magic Gel Protection",
+    category: "Extra Large 280mm",
   },
 ];
 
@@ -79,13 +66,13 @@ export const Skiper47Carousel: React.FC<ModelCarouselProps> = ({ className }) =>
       <div className="max-w-[1248px] mx-auto px-4 sm:px-6 mb-12 text-center">
         <span className="font-mono-kicker text-xs uppercase font-bold tracking-[0.14em] text-emerald-800 px-4 py-1.5 rounded-full bg-emerald-50 border border-emerald-200/80 inline-flex items-center gap-2 mb-3">
           <Sparkles className="w-3.5 h-3.5 text-emerald-600" />
-          [ LIFESTYLE REVEAL • CONFIDENCE IN MOTION ]
+          [ AUTHENTIC PRODUCT SHOWCASE • LIVE GALLERIES ]
         </span>
         <h2 className="font-heading font-extrabold text-3xl sm:text-5xl tracking-[-0.04em] text-[#162a22] uppercase">
-          Moments Of Pure Comfort
+          FineFeel In Real Life
         </h2>
         <p className="font-body text-sm sm:text-base text-[#40564d] mt-3 max-w-xl mx-auto">
-          Crafted to empower active days, peaceful nights, and worry-free living with ultra-soft hypoallergenic touch.
+          From pure organic cotton feather cushioning to live retail store activations, explore the real touch and reliability of FineFeel.
         </p>
       </div>
 
@@ -191,7 +178,7 @@ const Carousel_001 = ({
         {images.map((img, index) => (
           <SwiperSlide
             key={index}
-            className="w-[280px] sm:w-[320px] md:w-[360px] aspect-[4/5] rounded-[28px] overflow-hidden bg-white shadow-xl border border-emerald-100 flex flex-col justify-end p-6 select-none relative group"
+            className="w-[280px] sm:w-[340px] md:w-[400px] aspect-[4/3] sm:aspect-[16/11] rounded-[28px] overflow-hidden bg-white shadow-xl border border-emerald-100 flex flex-col justify-end p-6 select-none relative group"
           >
             {/* Background Image */}
             <div className="absolute inset-0 z-0 bg-neutral-100">
@@ -206,16 +193,16 @@ const Carousel_001 = ({
                   }
                 }}
               />
-              {/* Gradient Overlay for text readability */}
-              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent" />
+              {/* Gradient Overlay for crisp text contrast */}
+              <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent" />
             </div>
 
             {/* Bottom Card Content */}
             <div className="relative z-10 text-white space-y-1">
-              <span className="font-mono-kicker text-[10px] uppercase font-bold tracking-widest text-[#f16221] bg-black/40 backdrop-blur-md px-2.5 py-1 rounded-full border border-white/20 inline-block">
+              <span className="font-mono-kicker text-[10px] uppercase font-bold tracking-widest text-[#f16221] bg-black/50 backdrop-blur-md px-2.5 py-1 rounded-full border border-white/20 inline-block">
                 {img.category}
               </span>
-              <h3 className="font-heading font-extrabold text-lg sm:text-xl text-white leading-tight">
+              <h3 className="font-heading font-extrabold text-base sm:text-lg md:text-xl text-white leading-tight">
                 {img.title}
               </h3>
             </div>
