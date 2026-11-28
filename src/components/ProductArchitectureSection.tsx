@@ -31,7 +31,7 @@ export const ProductArchitectureSection = () => {
             href="#contact"
             title="FineFeel Anion Sanitary Napkins"
             description="7 Pads Wings XL (280mm). Extra absorbent SAP gel technology, anti-bacterial green chip, and cottony soft hygienic comfort."
-            image="/products/finefeel-blue-hands.jpg"
+            image="/products/finefeel-blue-hands.webp"
             badge="7 Pads Wings XL (280mm)"
             tags={["SAP Gel", "Anion Strip", "Over Night Care"]}
             surface="#fbfcf9"
@@ -44,7 +44,7 @@ export const ProductArchitectureSection = () => {
             href="#contact"
             title="FineFeel Cottony Soft Napkins"
             description="6 Pads Extra Large (280mm) with magic gel core, fresh floral scent, soft wings, and up to 12 hours sustained leak lock."
-            image="/products/finefeel-pink-cotton.jpg"
+            image="/products/finefeel-pink-cotton.webp"
             badge="6 Pads Extra Large (280mm)"
             tags={["Magic Gel Core", "Cottony Soft", "Up to 12HR"]}
             surface="#fbfcf9"
@@ -57,7 +57,7 @@ export const ProductArchitectureSection = () => {
             href="#contact"
             title="Baby Diaper & Adult Diapers"
             description="360° bubble-soft elastic waist, dual leg leak guards, high-speed fluid distribution, and rash-free breathability."
-            image="/products/finefeel-mall-activation.jpg"
+            image="/products/finefeel-mall-activation.webp"
             badge="Baby & Adult Line"
             tags={["Bubble Waist", "Dual Leak Guards", "Wetness Sensor"]}
             surface="#fbfcf9"
@@ -71,7 +71,7 @@ export const ProductArchitectureSection = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-5 relative rounded-2xl overflow-hidden border border-emerald-100 shadow-md h-64 sm:h-72">
               <img
-                src="/products/finefeel-pink-studio.jpg"
+                src="/products/finefeel-pink-studio.webp"
                 alt="FineFeel Packaging Studio Packshot"
                 className="w-full h-full object-cover object-center"
               />

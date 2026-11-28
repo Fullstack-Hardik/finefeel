@@ -23,7 +23,7 @@ export const HeroSection = () => {
           {/* Enhanced Visibility Background Visual (Clearly visible, less transparent) */}
           <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden flex items-center justify-center">
             <img
-              src="/products/hero-packet-hands.jpg"
+              src="/products/hero-packet-hands.webp"
               alt="FineFeel Anion Napkin in hands visual"
               className="w-full h-full object-cover object-center opacity-45 sm:opacity-50 group-hover:opacity-60 scale-100 group-hover:scale-105 transition-all duration-700 ease-out filter contrast-105"
             />

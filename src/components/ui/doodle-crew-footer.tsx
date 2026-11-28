@@ -208,15 +208,36 @@ const DEFAULT_CREW: CrewMember[] = [
 ]
 
 const DEFAULT_COLUMNS: FooterColumn[] = [
-  { title: "Products", links: [{ label: "Sanitary Pads", href: "#products" }, { label: "Ultra-Thin Napkins", href: "#products" }, { label: "Anion Series", href: "#products" }, { label: "Baby Diaper Pants", href: "#products" }] },
-  { title: "Standards", links: [{ label: "Japanese SAP Core", href: "#" }, { label: "Dermatology Lab", href: "#" }, { label: "ISO 9001:2015", href: "#" }, { label: "Touch-Free Cleanroom", href: "#" }] },
-  { title: "Distribution", links: [{ label: "Territory Allotment", href: "#pricing" }, { label: "Stockist Rates", href: "#pricing" }, { label: "Sample Kit", href: "#pricing" }, { label: "B2B Dispatch", href: "#contact" }] },
-  { title: "Company", links: [{ label: "About FineFeel", href: "#" }, { label: "Quality Manifesto", href: "#" }, { label: "Safety Policy", href: "#" }, { label: "Contact Us", href: "#contact" }] },
+  {
+    title: "Products",
+    links: [
+      { label: "Sanitary Napkins", href: "/#products" },
+      { label: "Anion Series", href: "/#products" },
+      { label: "Baby & Adult Diapers", href: "/#products" },
+      { label: "Product Gallery", href: "/gallery" },
+    ],
+  },
+  {
+    title: "Explore",
+    links: [
+      { label: "About FineFeel", href: "/#about" },
+      { label: "Technical FAQs", href: "/faq" },
+      { label: "Hygiene Blog", href: "/blog" },
+      { label: "Customer Reviews", href: "/#reviews" },
+    ],
+  },
+  {
+    title: "Contact",
+    links: [
+      { label: "Contact Us", href: "/contact" },
+      { label: "+91 79 7348 8163", href: "tel:+917973488163" },
+      { label: "sales@finefeelsecure.com", href: "mailto:sales@finefeelsecure.com" },
+    ],
+  },
 ]
 
 const DEFAULT_ACTIONS: FooterAction[] = [
-  { label: "Request Sample Kit", href: "#pricing", icon: "sparkle", variant: "outline" },
-  { label: "Initialize Wholesale Supply", href: "#contact", icon: "bolt", variant: "solid" },
+  { label: "Contact Us", href: "/contact", icon: "bolt", variant: "solid" },
 ]
 
 const DEFAULT_DOODLES: DoodleKind[] = ["flame", "sandwich", "star", "flame", "heart", "sandwich", "bolt", "sparkle"]
@@ -502,8 +523,8 @@ export function DoodleCrewFooter({
   columns = DEFAULT_COLUMNS,
   actions = DEFAULT_ACTIONS,
   copyright = "© 2026 FineFeel Secure Pvt. Ltd. All rights reserved.",
-  legal = [{ label: "Quality Standards", href: "#" }, { label: "Privacy Policy", href: "#" }, { label: "Compliance", href: "#" }],
-  socials = [{ label: "LinkedIn", href: "#" }, { label: "YouTube", href: "#" }, { label: "Twitter", href: "#" }],
+  legal = [],
+  socials = [],
   backToTop = true,
   crew = DEFAULT_CREW,
   doodles = DEFAULT_DOODLES,

@@ -1,10 +1,68 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://finefeelsecure.com";
+
 export const metadata: Metadata = {
-  title: "FineFeel Secure Pvt. Ltd. | Cinematic Momentum",
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: "FineFeel Secure Pvt. Ltd. | Feminine Hygiene & Baby Care Manufacturing",
+    template: "%s | FineFeel Secure Pvt. Ltd.",
+  },
   description:
-    "Extreme typographic scale & depth layering. High-velocity manufacturing and distribution for premium feminine hygiene and baby-care essentials.",
+    "FineFeel Secure Pvt. Ltd. manufactures ultra-thin anion sanitary napkins, Japanese SAP gel-core pads, and breathable baby & adult diapers in ISO 9001 certified clean-room facilities.",
+  keywords: [
+    "FineFeel Secure",
+    "sanitary napkins manufacturer India",
+    "anion sanitary pads",
+    "Japanese SAP gel sanitary pads",
+    "280mm XL sanitary napkins",
+    "baby diaper pants manufacturer",
+    "OEM feminine hygiene manufacturing",
+  ],
+  authors: [{ name: "FineFeel Secure Pvt. Ltd." }],
+  creator: "FineFeel Secure Pvt. Ltd.",
+  publisher: "FineFeel Secure Pvt. Ltd.",
+  alternates: {
+    canonical: "/",
+  },
+  verification: {
+    google: "lpuaZ6u1mqOiQSUXDsZP57q_j5pORu_g9lVi0rgp8fc",
+  },
+  openGraph: {
+    type: "website",
+    locale: "en_IN",
+    url: siteUrl,
+    siteName: "FineFeel Secure Pvt. Ltd.",
+    title: "FineFeel Secure Pvt. Ltd. | Engineered Absolute Protection",
+    description:
+      "Automated clean-room manufacturing of ultra-thin anion sanitary napkins, cottony soft 280mm XL pads, and feather-touch baby & adult diapers.",
+    images: [
+      {
+        url: "/products/finefeel-pink-cotton.webp",
+        width: 1200,
+        height: 630,
+        alt: "FineFeel Secure Cottony Soft 280mm XL Sanitary Napkins",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "FineFeel Secure Pvt. Ltd. | Engineered Absolute Protection",
+    description:
+      "Automated clean-room manufacturing of ultra-thin anion sanitary napkins and feather-touch baby & adult diapers.",
+    images: ["/products/finefeel-pink-cotton.webp"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
 };
 
 export default function RootLayout({
@@ -15,6 +73,22 @@ export default function RootLayout({
   return (
     <html lang="en" className="h-full antialiased scroll-smooth">
       <body className="min-h-full flex flex-col selection:bg-[#F16221] selection:text-white">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              name: "FineFeel Secure Pvt. Ltd.",
+              url: siteUrl,
+              logo: `${siteUrl}/products/finefeel-pink-cotton.webp`,
+              telephone: "+91-79-7348-8163",
+              email: "sales@finefeelsecure.com",
+              description:
+                "Manufacturer of ultra-thin anion sanitary napkins, Japanese SAP gel-core pads, and breathable baby & adult diapers in ISO 9001 certified clean-room facilities.",
+            }),
+          }}
+        />
         {children}
       </body>
     </html>
