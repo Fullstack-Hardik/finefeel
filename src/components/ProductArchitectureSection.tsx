@@ -39,14 +39,14 @@ export const ProductArchitectureSection = () => {
             monochrome={false}
           />
 
-          {/* Card 2: FineFeel Pink Pack (XXL 10 Pads - MRP ₹80) */}
+          {/* Card 2: FineFeel XXL Tripod with Anion & Hot Air Sheet (10 Pieces - MRP ₹80) */}
           <NotchedProjectCard
             href="/contact"
-            title="FineFeel Cottony XXL — MRP ₹80"
-            description="XXL 10 Pads Wings • MRP ₹80. Magic gel core, fresh floral scent, soft cottony cover, and up to 12 hours overnight leak protection."
+            title="XXL Tripod Anion — MRP ₹80"
+            description="XXL Tripod with Anion & Hot Air Sheet • 10 Pieces • MRP ₹80. Ultra-soft hot air breathable top-sheet, anion strip, and 12-hour leak protection."
             image="/products/finefeel-pink-cotton.webp"
-            badge="XXL 10 Pads • MRP ₹80"
-            tags={["MRP ₹80", "10 Pads XXL", "Up to 12HR"]}
+            badge="XXL 10 Pieces • MRP ₹80"
+            tags={["MRP ₹80", "Anion + Hot Air", "10 Pieces"]}
             surface="#fbfcf9"
             accent="#e11d48"
             monochrome={false}
