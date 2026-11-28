@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   verification: {
-    google: "lpuaZ6u1mqOiQSUXDsZP57q_j5pORu_g9lVi0rgp8fc",
+    google: "G-MCfspvx9O7zZA50yCn9vyam-q_GCguhEWLJwNp9vw",
   },
   openGraph: {
     type: "website",
