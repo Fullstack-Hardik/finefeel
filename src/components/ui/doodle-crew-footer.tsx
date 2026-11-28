@@ -231,7 +231,7 @@ const DEFAULT_COLUMNS: FooterColumn[] = [
     links: [
       { label: "Contact Us", href: "/contact" },
       { label: "+91 79 7348 8163", href: "tel:+917973488163" },
-      { label: "sales@finefeelsecure.com", href: "mailto:sales@finefeelsecure.com" },
+      { label: "infofinefeelsecurecompany@gmail.com", href: "mailto:infofinefeelsecurecompany@gmail.com" },
     ],
   },
 ]
@@ -524,7 +524,11 @@ export function DoodleCrewFooter({
   actions = DEFAULT_ACTIONS,
   copyright = "© 2026 FineFeel Secure Pvt. Ltd. All rights reserved.",
   legal = [],
-  socials = [],
+  socials = [
+    { label: "YouTube", href: "https://www.youtube.com/@Finefeelsecure-nh1yf/" },
+    { label: "Facebook", href: "https://www.facebook.com/p/Finefeel-Secure-Pvt-Ltd-100083066122060/" },
+    { label: "Tofler", href: "https://www.tofler.in/finefeel-secure-private-limited/company/U17299UP2021PTC146722" },
+  ],
   backToTop = true,
   crew = DEFAULT_CREW,
   doodles = DEFAULT_DOODLES,

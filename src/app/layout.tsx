@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://finefeelsecure.com";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://finefeelsecure.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -83,7 +83,22 @@ export default function RootLayout({
               url: siteUrl,
               logo: `${siteUrl}/products/finefeel-pink-cotton.webp`,
               telephone: "+91-79-7348-8163",
-              email: "sales@finefeelsecure.com",
+              email: "infofinefeelsecurecompany@gmail.com",
+              foundingDate: "2021-06-01",
+              identifier: "U17299UP2021PTC146722",
+              address: {
+                "@type": "PostalAddress",
+                streetAddress: "169, Village Jhunjhuni, Post Bashuma, Tehsil Mawana",
+                addressLocality: "Meerut",
+                addressRegion: "Uttar Pradesh",
+                postalCode: "250001",
+                addressCountry: "IN",
+              },
+              sameAs: [
+                "https://www.youtube.com/@Finefeelsecure-nh1yf/",
+                "https://www.facebook.com/p/Finefeel-Secure-Pvt-Ltd-100083066122060/",
+                "https://www.tofler.in/finefeel-secure-private-limited/company/U17299UP2021PTC146722",
+              ],
               description:
                 "Manufacturer of ultra-thin anion sanitary napkins, Japanese SAP gel-core pads, and breathable baby & adult diapers in ISO 9001 certified clean-room facilities.",
             }),

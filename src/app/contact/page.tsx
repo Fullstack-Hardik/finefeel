@@ -74,7 +74,11 @@ export default function ContactPage() {
                       </h2>
                       <p className="font-body text-sm text-[#40564d] mt-1 leading-relaxed">
                         FineFeel Secure Pvt. Ltd.<br />
-                        Industrial Hygiene &amp; Clean-Room Zone, India
+                        169, Village Jhunjhuni, Post Bashuma, Tehsil Mawana,<br />
+                        Meerut, Uttar Pradesh – 250001
+                      </p>
+                      <p className="font-mono-kicker text-[11px] text-emerald-800 mt-2 font-bold">
+                        CIN: U17299UP2021PTC146722 • Est. June 1, 2021
                       </p>
                     </div>
                   </div>
@@ -89,9 +93,12 @@ export default function ContactPage() {
                       <h2 className="font-heading font-bold text-base text-[#162a22] uppercase">
                         Email Inquiries
                       </h2>
-                      <p className="font-body text-sm text-[#40564d] mt-1">
-                        sales@finefeelsecure.com
-                      </p>
+                      <a
+                        href="mailto:infofinefeelsecurecompany@gmail.com"
+                        className="font-body text-sm text-emerald-800 hover:text-[#f16221] font-semibold mt-1 inline-block break-all"
+                      >
+                        infofinefeelsecurecompany@gmail.com
+                      </a>
                       <p className="font-body text-xs text-emerald-700 mt-1">
                         Distribution, OEM &amp; Retail Partnerships
                       </p>
