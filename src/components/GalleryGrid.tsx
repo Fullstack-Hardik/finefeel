@@ -34,6 +34,22 @@ const galleryItems: GalleryItem[] = [
     caption: "7 Pads Wings Regular 230mm • MRP ₹28 with Magic Gel, Fresh Flower Scent, and SAP Gel Technology.",
   },
   {
+    id: "xl-30",
+    src: "/products/finefeel-xl-30.webp",
+    alt: "FineFeel Secure Extra Large 280mm XL 6 Pads Wings MRP 30 sanitary napkin pack",
+    title: "FineFeel XL 280mm — MRP ₹30",
+    category: "Products",
+    caption: "6 Pads Wings Extra Large 280mm XL • MRP ₹30 with Magic Gel and SAP Gel Technology.",
+  },
+  {
+    id: "xl-artwork",
+    src: "/products/finefeel-xl-artwork.webp",
+    alt: "FineFeel Secure Extra Large 280mm XL 6 Pads Wings packaging specification artwork",
+    title: "XL 280mm Packaging Spec",
+    category: "Products",
+    caption: "Official packaging dieline and usage instructions for FineFeel Secure 6 Pads Wings 280mm XL.",
+  },
+  {
     id: "blue-hands",
     src: "/products/finefeel-blue-hands.webp",
     alt: "FineFeel Anion Sanitary Napkins 7 Pads Wings Ultra Thin 280mm XL pack held in hands",

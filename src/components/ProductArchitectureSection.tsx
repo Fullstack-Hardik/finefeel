@@ -38,6 +38,19 @@ export const ProductArchitectureSection = () => {
             accent="#db2777"
             monochrome={false}
           />
+
+          {/* Card 0b: FineFeel XL 280mm (6 Pads Wings - MRP ₹30) */}
+          <NotchedProjectCard
+            href="/contact"
+            title="FineFeel XL — MRP ₹30"
+            description="Extra Large 280mm XL • 6 Pads Wings • MRP ₹30. Magic Gel, fresh flower scent, up to 100% stain protection, and SAP gel technology."
+            image="/products/finefeel-xl-30.webp"
+            badge="XL 6 Pads • MRP ₹30"
+            tags={["MRP ₹30", "280mm XL", "6 Pads Wings"]}
+            surface="#fbfcf9"
+            accent="#e11d48"
+            monochrome={false}
+          />
           {/* Card 1: FineFeel Blue Pack (XL 7 Pads - MRP ₹45) */}
           <NotchedProjectCard
             href="/contact"
