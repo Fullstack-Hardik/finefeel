@@ -26,6 +26,14 @@ const showcaseItems: GalleryItem[] = Array.from({ length: 24 }, (_, idx) => {
 
 const galleryItems: GalleryItem[] = [
   {
+    id: "regular-28",
+    src: "/products/finefeel-regular-28.webp",
+    alt: "FineFeel Secure Regular 230mm 7 Pads Wings MRP 28 sanitary napkin pack",
+    title: "FineFeel Regular 230mm — MRP ₹28",
+    category: "Products",
+    caption: "7 Pads Wings Regular 230mm • MRP ₹28 with Magic Gel, Fresh Flower Scent, and SAP Gel Technology.",
+  },
+  {
     id: "blue-hands",
     src: "/products/finefeel-blue-hands.webp",
     alt: "FineFeel Anion Sanitary Napkins 7 Pads Wings Ultra Thin 280mm XL pack held in hands",

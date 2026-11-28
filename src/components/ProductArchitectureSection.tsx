@@ -24,8 +24,20 @@ export const ProductArchitectureSection = () => {
           </p>
         </div>
 
-        {/* 3 Notched Project Cards with professional studio photos from the carousel */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        {/* 4 Notched Project Cards with professional studio photos */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          {/* Card 0: FineFeel Regular 230mm (7 Pads Wings - MRP ₹28) */}
+          <NotchedProjectCard
+            href="/contact"
+            title="FineFeel Regular — MRP ₹28"
+            description="Regular 230mm • 7 Pads Wings • MRP ₹28. Magic Gel core, fresh flower scent, up to 100% stain protection, and SAP gel technology."
+            image="/products/finefeel-regular-28.webp"
+            badge="Regular 7 Pads • MRP ₹28"
+            tags={["MRP ₹28", "230mm Regular", "Magic Gel"]}
+            surface="#fbfcf9"
+            accent="#db2777"
+            monochrome={false}
+          />
           {/* Card 1: FineFeel Blue Pack (XL 7 Pads - MRP ₹45) */}
           <NotchedProjectCard
             href="/contact"
