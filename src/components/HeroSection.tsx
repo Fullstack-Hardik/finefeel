@@ -56,8 +56,8 @@ export const HeroSection = () => {
 
           {/* Body text in Inter */}
           <p className="relative z-10 font-body text-sm sm:text-base lg:text-lg text-[#1e342a] font-semibold leading-[1.65] max-w-2xl mx-auto mt-4 sm:mt-5 bg-white/70 backdrop-blur-sm p-3 rounded-2xl border border-emerald-100/60 shadow-xs">
-            FineFeel Secure Pvt. Ltd. deploys continuous high-speed automation and Japanese SAP cores 
-            to produce next-generation feminine hygiene and infant-care essentials at scale.
+            Fine Feel (FineFeel Secure Pvt. Ltd.) deploys continuous high-speed automation and Japanese SAP cores 
+            to produce next-generation sanitary pads, period care, and infant-care essentials in India.
           </p>
 
           {/* Quick Metrics Badges in Hero */}

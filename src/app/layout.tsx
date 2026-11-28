@@ -6,19 +6,25 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://finefeelsecure.verc
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "FineFeel Secure Pvt. Ltd. | Feminine Hygiene & Baby Care Manufacturing",
-    template: "%s | FineFeel Secure Pvt. Ltd.",
+    default: "Fine Feel (FineFeel) Official | Fine Feel Secure Sanitary Pads & Hygiene India",
+    template: "%s | Fine Feel (FineFeel Secure)",
   },
   description:
-    "FineFeel Secure Pvt. Ltd. manufactures ultra-thin anion sanitary napkins, Japanese SAP gel-core pads, and breathable baby & adult diapers in ISO 9001 certified clean-room facilities.",
+    "Official website of Fine Feel (FineFeel Secure Pvt. Ltd., India). Shop and distribute Fine Feel sanitary pads, anion period care, feminine hygiene, and baby & adult diapers.",
   keywords: [
-    "FineFeel Secure",
+    "Fine Feel",
+    "FineFeel",
+    "Fine Feel Official",
+    "Fine Feel Website",
+    "Fine Feel India",
+    "Fine Feel Secure",
+    "Fine Feel Sanitary Pads",
+    "Fine Feel Period Care",
+    "Fine Feel Feminine Hygiene",
+    "Fine Feel Personal Care",
+    "Fine Feel Products",
     "sanitary napkins manufacturer India",
-    "anion sanitary pads",
     "Japanese SAP gel sanitary pads",
-    "280mm XL sanitary napkins",
-    "baby diaper pants manufacturer",
-    "OEM feminine hygiene manufacturing",
   ],
   authors: [{ name: "FineFeel Secure Pvt. Ltd." }],
   creator: "FineFeel Secure Pvt. Ltd.",
@@ -76,32 +82,48 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "Organization",
-              name: "FineFeel Secure Pvt. Ltd.",
-              url: siteUrl,
-              logo: `${siteUrl}/products/finefeel-pink-cotton.webp`,
-              telephone: "+91-79-7348-8163",
-              email: "infofinefeelsecurecompany@gmail.com",
-              foundingDate: "2021-06-01",
-              identifier: "U17299UP2021PTC146722",
-              address: {
-                "@type": "PostalAddress",
-                streetAddress: "169, Village Jhunjhuni, Post Bashuma, Tehsil Mawana",
-                addressLocality: "Meerut",
-                addressRegion: "Uttar Pradesh",
-                postalCode: "250001",
-                addressCountry: "IN",
+            __html: JSON.stringify([
+              {
+                "@context": "https://schema.org",
+                "@type": "Organization",
+                name: "Fine Feel Secure Pvt. Ltd.",
+                alternateName: [
+                  "Fine Feel",
+                  "FineFeel",
+                  "Fine Feel Official",
+                  "FineFeel Secure",
+                  "Secure Feel",
+                ],
+                url: siteUrl,
+                logo: `${siteUrl}/products/finefeel-pink-cotton.webp`,
+                telephone: "+91-79-7348-8163",
+                email: "infofinefeelsecurecompany@gmail.com",
+                foundingDate: "2021-06-01",
+                identifier: "U17299UP2021PTC146722",
+                address: {
+                  "@type": "PostalAddress",
+                  streetAddress: "169, Village Jhunjhuni, Post Bashuma, Tehsil Mawana",
+                  addressLocality: "Meerut",
+                  addressRegion: "Uttar Pradesh",
+                  postalCode: "250001",
+                  addressCountry: "IN",
+                },
+                sameAs: [
+                  "https://www.youtube.com/@Finefeelsecure-nh1yf/",
+                  "https://www.facebook.com/p/Finefeel-Secure-Pvt-Ltd-100083066122060/",
+                  "https://www.tofler.in/finefeel-secure-private-limited/company/U17299UP2021PTC146722",
+                ],
+                description:
+                  "Official manufacturer of Fine Feel (FineFeel) sanitary pads, anion period care, feminine hygiene, and breathable baby & adult diapers in India.",
               },
-              sameAs: [
-                "https://www.youtube.com/@Finefeelsecure-nh1yf/",
-                "https://www.facebook.com/p/Finefeel-Secure-Pvt-Ltd-100083066122060/",
-                "https://www.tofler.in/finefeel-secure-private-limited/company/U17299UP2021PTC146722",
-              ],
-              description:
-                "Manufacturer of ultra-thin anion sanitary napkins, Japanese SAP gel-core pads, and breathable baby & adult diapers in ISO 9001 certified clean-room facilities.",
-            }),
+              {
+                "@context": "https://schema.org",
+                "@type": "WebSite",
+                name: "Fine Feel Official Website",
+                alternateName: ["FineFeel", "Fine Feel Secure", "Fine Feel India"],
+                url: siteUrl,
+              },
+            ]),
           }}
         />
         {children}

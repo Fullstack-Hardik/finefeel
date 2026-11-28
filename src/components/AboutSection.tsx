@@ -30,10 +30,10 @@ export const AboutSection = () => {
               <span className="text-emerald-700">Engineered For Living.</span>
             </h2>
             <p className="font-body text-base sm:text-lg text-[#3b5046] leading-relaxed mt-5">
-              FineFeel Secure Pvt. Ltd. is a modern hygiene and personal wellness manufacturer. 
+              Fine Feel (FineFeel Secure Pvt. Ltd.) is an Indian feminine hygiene and personal care manufacturer. 
               We combine Japanese super-absorbent polymer (SAP) technology, continuous clean-room automation, 
-              and ethically sourced organic cotton fibers to deliver zero-leak security, hypoallergenic comfort, 
-              and reliable care for women and families across global markets.
+              and ethically sourced organic cotton fibers to deliver zero-leak sanitary pads, period care, 
+              and skin-safe comfort for women and families.
             </p>
           </div>
 
