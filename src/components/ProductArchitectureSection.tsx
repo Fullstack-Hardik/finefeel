@@ -26,35 +26,35 @@ export const ProductArchitectureSection = () => {
 
         {/* 3 Notched Project Cards with professional studio photos from the carousel */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {/* Card 1: FineFeel Anion Sanitary Napkins in hands (High aesthetic professional shot) */}
+          {/* Card 1: FineFeel Blue Pack (XL 7 Pads - MRP ₹45) */}
           <NotchedProjectCard
-            href="#contact"
-            title="FineFeel Anion Sanitary Napkins"
-            description="7 Pads Wings XL (280mm). Extra absorbent SAP gel technology, anti-bacterial green chip, and cottony soft hygienic comfort."
+            href="/contact"
+            title="FineFeel Anion XL — MRP ₹45"
+            description="XL 7 Pads Wings (280mm) • MRP ₹45. Extra absorbent Japanese SAP gel technology, anti-bacterial green anion strip, and cottony soft comfort."
             image="/products/finefeel-blue-hands.webp"
-            badge="7 Pads Wings XL (280mm)"
-            tags={["SAP Gel", "Anion Strip", "Over Night Care"]}
+            badge="XL 7 Pads • MRP ₹45"
+            tags={["MRP ₹45", "7 Pads XL", "SAP Gel"]}
             surface="#fbfcf9"
             accent="#0284c7"
             monochrome={false}
           />
 
-          {/* Card 2: FineFeel Pink Pack on pure cotton & feathers (High aesthetic studio shot) */}
+          {/* Card 2: FineFeel Pink Pack (XXL 10 Pads - MRP ₹80) */}
           <NotchedProjectCard
-            href="#contact"
-            title="FineFeel Cottony Soft Napkins"
-            description="6 Pads Extra Large (280mm) with magic gel core, fresh floral scent, soft wings, and up to 12 hours sustained leak lock."
+            href="/contact"
+            title="FineFeel Cottony XXL — MRP ₹80"
+            description="XXL 10 Pads Wings • MRP ₹80. Magic gel core, fresh floral scent, soft cottony cover, and up to 12 hours overnight leak protection."
             image="/products/finefeel-pink-cotton.webp"
-            badge="6 Pads Extra Large (280mm)"
-            tags={["Magic Gel Core", "Cottony Soft", "Up to 12HR"]}
+            badge="XXL 10 Pads • MRP ₹80"
+            tags={["MRP ₹80", "10 Pads XXL", "Up to 12HR"]}
             surface="#fbfcf9"
             accent="#e11d48"
             monochrome={false}
           />
 
-          {/* Card 3: FineFeel Mall Activation / Brand Lineup */}
+          {/* Card 3: FineFeel Baby & Adult Diapers Line */}
           <NotchedProjectCard
-            href="#contact"
+            href="/contact"
             title="Baby Diaper & Adult Diapers"
             description="360° bubble-soft elastic waist, dual leg leak guards, high-speed fluid distribution, and rash-free breathability."
             image="/products/finefeel-mall-activation.webp"
